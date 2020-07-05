@@ -22,7 +22,26 @@
     "status": 200,
     "success": true,
     "message": "수업 목록 조회 성공",
-    "data": []
+    "data": [
+        {
+            lid: 1,
+            lectureName: 엄서영과 권세희의 수학수업,
+            color: "yellow",
+            othersUrl: [
+                "https://sopt-26.s3.ap-northeast-2.amazonaws.com/1590760250103.jpeg",
+                "https://sopt-26.s3.ap-northeast-2.amazonaws.com/1590760250103.jpeg"
+            ]
+        },
+        {
+            lid: 2,
+            lectureName: 이유영과 권세희의 국어수업,
+            color: "green",
+            othersUrl: [
+                "https://sopt-26.s3.ap-northeast-2.amazonaws.com/1590760250103.jpeg",
+                "https://sopt-26.s3.ap-northeast-2.amazonaws.com/1590760250103.jpeg"
+            ]
+        },
+    ]
 }
 ```
 
