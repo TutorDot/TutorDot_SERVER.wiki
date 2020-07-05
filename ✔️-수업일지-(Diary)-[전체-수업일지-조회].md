@@ -30,7 +30,7 @@ Response
                "totalHours":16,
                "classProgress":"수학의 정석 1권",
                "homework":"수학의 정석 6~10 페이지",
-               "hwPerformance":동그라미 이미지 경로,
+               "hwPerformance":1,
              },
              {
                "color":2,
@@ -39,7 +39,7 @@ Response
                "totalHours":16,
                "classProgress":"과학의 세계 1권",
                "homework":"과학의 세계 1~5 페이지",
-               "hwPerformance":세모 이미지 경로,
+               "hwPerformance":2,
              }
           ]
        }
@@ -51,7 +51,10 @@ Response
 * totalHours: 입금 주기
 * classProgress: 진도 
 * homework: 숙제
-* hwPerformance: 숙제 이행률(동그라미/세모/엑스) 이미지
+* hwPerformance: 숙제 이행률(동그라미/세모/엑스)
+  **동그라미: 1**
+  **세모: 2**
+  **엑스: 3**
 
 ### < Fail >
 
