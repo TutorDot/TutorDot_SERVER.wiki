@@ -21,12 +21,38 @@ Response
 {
   "status": 200,
   "success": true,
-  "message": "과외 이름 목록 조회 성공",
-  "data": {
-       "lectureName":"권세희의 재밌는 수학과외"
-    }
-}
+  "message": "전체 수업일지 조회 성공",
+  "data": [
+             {
+               "color":1,
+               "times":3,
+               //"hour":12,
+               "totalHours":16,
+               "classProgress":"수학의 정석 1권",
+               "homework":"수학의 정석 6~10 페이지",
+               "hwPerformance":동그라미 이미지 경로,
+             },
+             {
+               "color":2,
+               "times":2,
+               //"hour":10,
+               "totalHours":16,
+               "classProgress":"수학의 정석 1권",
+               "homework":"수학의 정석 1~5 페이지",
+               "hwPerformance":세모 이미지 경로,
+             }
+          ]
+       }
 ```
+
+* color: 수업 별 색깔
+* times: 수업 회차
+* hour: 총 수업 시간(계속 누적되는 값)
+* totalHours: 입금 주기
+* classProgress: 진도 
+* homework: 숙제
+* hwPerformance: 숙제 이행률(동그라미/세모/엑스) 이미지
+
 ### < Fail >
 
 * jwt 없을 때
