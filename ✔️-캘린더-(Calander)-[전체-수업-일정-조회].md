@@ -30,6 +30,14 @@
     "endTime": "04:00"
 }
 ```
+-lectureName: 튜터가 설정한 수업명
+-color: 수업색
+-times: 회차 정보
+-hour: 한 회차의 수업 시간
+-location: 위치 정보
+-date: 날짜 정보
+-startTime: 수업 시작 시각
+-endTime: 수업 끝나는 시각
 
 
 ### < Success >
@@ -55,10 +63,20 @@
 
 - 조회 실패
 
-```json
+- jwt 없을 때
+```
 {
-   "status" : 200,
-   "success" : false,
-   "message" : "캘린더 조회 실패"
+    "status": 400,
+    "success": false,
+    "message": "토큰값이 없습니다.",
+}
+```
+
+- 유효하지 않는 jwt
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "토큰이 유효하지 않습니다.",
 }
 ```
