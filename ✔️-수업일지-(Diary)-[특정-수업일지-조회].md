@@ -2,7 +2,7 @@
 |------|---|---|---|
 |GET|/diary/:lid|수업 편집 버튼|수업일지|
 
-Request Header
+↗️ Request Header
 ============
 ```
 {
@@ -12,10 +12,10 @@ Request Header
 ```
 * jwt는 login시 생성된 토큰만을 기입해주셔야 유효성 체크가 됩니다. (유효기간 200H)
 
-Response
+↘️ Response
 ============
 
-### < success >
+### 🔵 success 
 
 ```
 {
@@ -54,7 +54,7 @@ Response
 * hwPerformance: 숙제 이행률[**동그라미(1)/세모(2)/엑스(3)**]
 
 
-### < Fail >
+### ❌ Fail 
 
 * jwt 없을 때
 
