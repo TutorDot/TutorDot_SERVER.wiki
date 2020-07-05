@@ -23,13 +23,13 @@
 ```json
 {
     "lectureName": "신연상 학생 수학 수업",
-    "color": "",
+    "color": "yellow",
     "times": "6회차",
     "hour": "2시간",
     "location": "강남구청역",
     "date": "2020-05-29",
-    "startTime": "02:00pm",
-    "endTime": "04:00pm"
+    "startTime": "02:00",
+    "endTime": "04:00"
 }
 ```
 
@@ -42,13 +42,13 @@
     "message": "",
     "data": {
        "lectureName": "신연상 학생 수학 수업",
-       "color": "",
+       "color": "yellow",
        "times": "6회차",
        "hour": "2시간",
        "location": "강남구청역",
        "date": "2020-05-29",
-       "startTime": "02:00pm",
-       "endTime": "04:00pm"
+       "startTime": "02:00",
+       "endTime": "04:00"
    }
 }
 ```
