@@ -1,10 +1,8 @@
 # ✔️ BaseURL = 3.22.173.242:3000
 
-** lid : lectureId
-
-** did : diaryId
-
-** cid : classId
+** lid : lectureId<br>
+** did : diaryId<br>
+** cid : classId<br>
 
 
 ### 계정관련 (User)
