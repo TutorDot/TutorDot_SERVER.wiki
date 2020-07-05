@@ -22,7 +22,7 @@
 ### Response Body
 ```json
 {
-    "lectureName": "수학 수업",
+    "lectureName": "신연상 학생 수학 수업",
     "color": "",
     "times": "6회차",
     "hour": "2시간",
