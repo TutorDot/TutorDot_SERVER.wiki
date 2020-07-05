@@ -30,14 +30,14 @@
     "endTime": "04:00"
 }
 ```
--lectureName: 튜터가 설정한 수업명
--color: 수업색
--times: 회차 정보
--hour: 한 회차의 수업 시간
--location: 위치 정보
--date: 날짜 정보
--startTime: 수업 시작 시각
--endTime: 수업 끝나는 시각
+- lectureName: 튜터가 설정한 수업명
+- color: 수업색
+- times: 회차 정보
+- hour: 한 회차의 수업 시간
+- location: 위치 정보
+- date: 날짜 정보
+- startTime: 수업 시작 시각
+- endTime: 수업 끝나는 시각
 
 
 ### < Success >
