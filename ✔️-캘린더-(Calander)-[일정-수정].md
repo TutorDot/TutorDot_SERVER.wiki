@@ -22,6 +22,9 @@
    "location": "강남구청역 스타벅스 2층"
 }
 ```
+- startTime: 수업 시작 시각
+- endTime: 수업 끝나는 시각
+- location: 위치 정보
 
 ## Response
 
