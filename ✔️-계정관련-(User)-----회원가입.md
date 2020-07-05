@@ -1,6 +1,6 @@
 |메소드|경로|설명|뷰|
 |------|---|---|---|
-|POST|/user/signup|회원가입||
+|POST|/user/signup|회원가입|회원가입|
 
 Request Header
 ============
