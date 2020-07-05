@@ -12,12 +12,20 @@
 
 ### 캘린더 (Calander)
 
+* [POST] `/user/signup` - 회원가입
+* [POST] `/user/signin` - 로그인
+* [GET] `/user/profile` - 간편 프로필
+* [PUT] `/user/profile` - 프로필 수정
+* [DELETE] `/user/profile` - 서비스 탈퇴
+
 ### 수업일지 (Diary)
 
-* [GET] `/lecture/toggle` - 과외이름 목록 조회
-* [GET] `/diary` - 전체 수업 일지 조회
-* [GET] `/diary/:lid` - 특정 수업 일지 조회
-* [GET] `/diary/bar/:lid` - 막대그래프 조회
-* [PUT] `/diary/hw/:did` - 수업 일지 수정
+* [GET] `/lecture` - 수업 목록 조회
+* [GET] `/lecture/:lid` - 수업 상세 조회
+* [PUT] `/lecture/:lid` - 수업 정보 수정
+* [GET] `/lecture/invitation/:lid` - 수업 초대
+* [POST] `/lecture` - 수업 추가
+* [DELETE] `/lecture/:lid` - 수업방 나가기
+* [GET] `/lecture/toggle` - 토글 수업목록 조회
 
 ### 알림 (notice)
