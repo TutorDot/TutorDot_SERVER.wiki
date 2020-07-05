@@ -10,6 +10,14 @@
 
 ### 수업관리 (Lecture)
 
+* [GET] `/lecture` - 수업 목록 조회
+* [GET] `/lecture/:lid` - 수업 상세 조회
+* [PUT] `/lecture/:lid` - 수업 정보 수정
+* [GET] `/lecture/invitation/:lid` - 수업 초대
+* [POST] `/lecture` - 수업 추가
+* [DELETE] `/lecture/:lid` - 수업방 나가기
+* [GET] `/lecture/toggle` - 토글 수업목록 조회
+
 ### 캘린더 (Calander)
 
 * [POST] `/user/signup` - 회원가입
@@ -20,12 +28,5 @@
 
 ### 수업일지 (Diary)
 
-* [GET] `/lecture` - 수업 목록 조회
-* [GET] `/lecture/:lid` - 수업 상세 조회
-* [PUT] `/lecture/:lid` - 수업 정보 수정
-* [GET] `/lecture/invitation/:lid` - 수업 초대
-* [POST] `/lecture` - 수업 추가
-* [DELETE] `/lecture/:lid` - 수업방 나가기
-* [GET] `/lecture/toggle` - 토글 수업목록 조회
 
 ### 알림 (notice)
