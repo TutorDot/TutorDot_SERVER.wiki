@@ -26,6 +26,11 @@
     "location": "강남구청역"
 }
 ```
+- lectureName: 튜터가 설정한 수업명
+- date: 날짜 정보
+- startTime: 수업 시작 시각
+- endTime: 수업 끝나는 시각
+- location: 위치 정보
 
 
 ### < Success >
@@ -46,12 +51,20 @@
 
 ### < Fail >
 
-- 조회 실패
-
-```json
+- jwt 없을 때
+```
 {
-   "status" : 200,
-   "success" : false,
-   "message" : "상세 일정 조회 실패"
+    "status": 400,
+    "success": false,
+    "message": "토큰값이 없습니다.",
+}
+```
+
+- 유효하지 않는 jwt
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "토큰이 유효하지 않습니다.",
 }
 ```
