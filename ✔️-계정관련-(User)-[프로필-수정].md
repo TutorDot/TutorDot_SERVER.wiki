@@ -12,6 +12,21 @@ Request Header
 ```
 * jwt는 login시 생성된 토큰만을 기입해주셔야 유효성 체크가 됩니다. (유효기간 200H)
 
+Request Body
+============
+```
+{
+    "userName":"변경된 sehee",
+    "role": tutor,
+    "intro": "변경했다ㅏㅏ 나는 물리와 수학을 가르치는 권세희선생님입니다!",
+    "profile":"변경된 이미지 경로"
+}
+```
+* userName: 사용자 이름
+* role: 사용자 역할(튜터/튜티)
+* intro: 사용자 한 줄 자기소개
+* profile: 사용자 프로필 사진
+
 Response
 ============
 
@@ -58,6 +73,15 @@ Response
     "status": 401,
     "success": false,
     "message": "토큰이 만료되었습니다."
+}
+```
+* 데이터 누락
+
+```
+{
+    "status": 400,
+    "success": false,
+    "message": ""
 }
 ```
 
