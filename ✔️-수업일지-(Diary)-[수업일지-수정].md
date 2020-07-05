@@ -12,37 +12,18 @@ Request Header
 ```
 * jwt는 login시 생성된 토큰만을 기입해주셔야 유효성 체크가 됩니다. (유효기간 200H)
 
-Response
+Request Body
 ============
-
-### < success >
-
 ```
-{
-  "status": 200,
-  "success": true,
-  "message": "특정 수업일지 조회 성공",
-  "data": [
-             {
-               "color":1,
-               "times":3,
-               //"hour":12,
-               "totalHours":16,
-               "classProgress":"수학의 정석 1권",
-               "homework":"수학의 정석 6~10 페이지",
-               "hwPerformance":1,
-             },
-             {
-               "color":1,
-               "times":2,
-               //"hour":10,
-               "totalHours":16,
-               "classProgress":"수학의 정석 1권",
-               "homework":"수학의 정석 1~5 페이지",
-               "hwPerformance":2,
-             }
-          ]
-       }
+ {
+    "color":1,
+    "times":2,
+    //"hour":10,
+    "totalHours":16,
+    "classProgress":"수정 수학의 정석 1권",
+    "homework":"수정 수학의 정석 1~5 페이지",
+    "hwPerformance":3,
+}
 ```
 
 * color: 수업 별 색깔
@@ -53,6 +34,20 @@ Response
 * homework: 숙제
 * hwPerformance: 숙제 이행률[**동그라미(1)/세모(2)/엑스(3)**]
 
+
+
+Response
+============
+
+### < success >
+
+```
+{
+  "status": 200,
+  "success": true,
+  "message": "특정 수업일지 수정 성공",
+}
+```
 
 ### < Fail >
 
@@ -75,5 +70,14 @@ Response
 }
 ```
 
+* 데이터 누락
+
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "필요한 값이 없습니다. "
+}
+```
 
 
