@@ -2,7 +2,7 @@
 |------|---|---|---|
 |GET|/diary/bar/:lid|일지 > 과외 선택시|수업일지|
 
-Request Header
+↗️ Request Header
 ============
 ```
 {
@@ -12,10 +12,10 @@ Request Header
 ```
 * jwt는 login시 생성된 토큰만을 기입해주셔야 유효성 체크가 됩니다. (유효기간 200H)
 
-Response
+↘️ Response
 ============
 
-### < success >
+### 🔵 success
 
 ```
 {
@@ -36,7 +36,7 @@ Response
 * hour: 총 수업 시간(계속 누적되는 값)
 * totalHours: 입금 주기
 
-### < Fail >
+### ❌ Fail
 
 * jwt 없을 때
 
