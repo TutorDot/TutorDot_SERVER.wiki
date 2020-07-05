@@ -37,14 +37,9 @@ Response
   "status": 200,
   "success": true,
   "message": "프로필 수정 성공",
-  "data": {
-       "userName":"변경된 sehee",
-       "role": tutor,
-       "intro": "변경했다ㅏㅏ 나는 물리와 수학을 가르치는 권세희선생님입니다!",
-       "profile":"변경된 이미지 경로"
-    }
 }
 ```
+
 ### < Fail >
 
 * jwt 없을 때
@@ -75,13 +70,14 @@ Response
     "message": "토큰이 만료되었습니다."
 }
 ```
+
 * 데이터 누락
 
 ```
 {
     "status": 400,
     "success": false,
-    "message": ""
+    "message": "필요한 값이 없습니다. userName, role"
 }
 ```
 
