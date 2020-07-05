@@ -56,9 +56,49 @@
 
 ## 🟧 수업 목록 조회
 마이탭 버튼👇🏻 
+
 | 메소드 | 경로 | 뷰 |
 |----|----|----|
 | GET | /lecture | 마이 |
+
+### ↗️ Request Header
+```
+{
+    "Content-Type": "application/json",
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjIsIm5hbWUiOiLqsr3shJ
+}
+```
+
+### ↘️ Response Body
+
+#### 🔵 success
+```
+{
+    "status": 200,
+    "success": true,
+    "message": "수업 목록 조회 성공",
+    "data": []
+}
+```
+
+#### ❌ fail
+- jwt 없을 때
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "토큰값이 없습니다.",
+}
+```
+
+- 유효하지 않는 jwt
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "토큰이 유효하지 않습니다.",
+}
+```
 
 ----------------------------------
 
