@@ -37,6 +37,7 @@
     "success": false,
     "message": "lid값이 없습니다.",
 }
+```
 
 - 해당 수업이 없을 때
 ```
