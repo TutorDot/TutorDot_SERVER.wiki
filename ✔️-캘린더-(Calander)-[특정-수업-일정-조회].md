@@ -37,11 +37,11 @@
 ### < Success >
 ```json
 {
-    "status": 204,
+    "status": 200,
     "success": true,
     "message": "",
     "data": {
-       "lectureName": "즐건 수학 시간",
+       "lectureName": "신연상 학생 수학 수업",
        "color": "",
        "times": "6회차",
        "hour": "2시간",
