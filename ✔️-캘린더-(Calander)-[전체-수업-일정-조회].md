@@ -21,13 +21,13 @@
 ```json
 {
     "lectureName": "즐건 수학 시간",
-    "color": "",
+    "color": "yellow",
     "times": "6회차",
     "hour": "2시간",
     "location": "강남구청역",
     "date": "2020-05-29",
-    "startTime": "02:00pm",
-    "endTime": "04:00pm"
+    "startTime": "02:00",
+    "endTime": "04:00"
 }
 ```
 
@@ -35,18 +35,18 @@
 ### < Success >
 ```json
 {
-    "status": 204,
+    "status": 200,
     "success": true,
     "message": "",
     "data": {
        "lectureName": "즐건 수학 시간",
-       "color": "",
+       "color": "yellow",
        "times": "6회차",
        "hour": "2시간",
        "location": "강남구청역",
        "date": "2020-05-29",
-       "startTime": "02:00pm",
-       "endTime": "04:00pm"
+       "startTime": "02:00",
+       "endTime": "04:00"
    }
 }
 ```
