@@ -57,7 +57,7 @@ Response
 {
     "status": 400,
     "success": false,
-    "message": "필요한 값이 없습니다."
+    "message": "필요한 값이 없습니다. userName, email, password, role"
 }
 ```
 
