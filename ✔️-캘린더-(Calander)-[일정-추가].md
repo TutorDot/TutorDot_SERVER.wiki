@@ -9,7 +9,8 @@
 
 ```json
 {
-    "Content-Type": "application/json"
+    "Content-Type": "application/json",
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjIsIm5hbWUiOiLqsr3shJ
 }
 ```
 
@@ -30,14 +31,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "",
-    "data": {
-       "lectureName": "신연상 학생 수학 수업",
-       "date": "2020-05-30",
-       "startTime": "01:00",
-       "endTime": "03:00",
-       "location": "강남구청역 스타벅스 2층"    
-   }
+    "message": "캘린더 일정 등록 성공"
 }
 ```
 
