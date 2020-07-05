@@ -1,6 +1,6 @@
 |메소드|경로|설명|뷰|
 |------|---|---|---|
-|GET|/lecture/toggle|토글 버튼 클릭 시|수업일지|
+|GET|/lecture/toggle|일지 탭 클릭시|수업일지|
 
 Request Header
 ============
