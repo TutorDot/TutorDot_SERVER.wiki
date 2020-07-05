@@ -1,15 +1,15 @@
 |메소드|경로|설명|뷰|
 |------|---|---|---|
-|POST|/user/signin|로그인|로그인|
+|POST|/user/signin|로그인 버튼 클릭 시|로그인|
 
-Request Header
+↗️ Request Header
 ============
 ```
 {
     "Content-Type":"application/json"
 }
 ```
-Request Body
+↗️ Request Body
 ============
 ```
 {
@@ -20,10 +20,10 @@ Request Body
 * email: 사용자 이메일
 * password: 사용자 비밀번호
 
-Response
+↘️ Response
 ============
 
-### < success >
+### 🔵 success 
 
 ```
 {
@@ -35,7 +35,7 @@ Response
     }
 }
 ```
-### < Fail >
+### ❌ Fail
 
 * 비밀번호 오류
 
