@@ -1,8 +1,8 @@
 |메소드|경로|설명|뷰|
 |------|---|---|---|
-|DELETE|/user/profile|서비스 탈퇴|마이|
+|DELETE|/user/profile|탈퇴 버튼 클릭 시|마이|
 
-Request Header
+↗️ Request Header
 ============
 ```
 {
@@ -12,10 +12,10 @@ Request Header
 ```
 * jwt는 login시 생성된 토큰만을 기입해주셔야 유효성 체크가 됩니다. (유효기간 200H)
 
-Response
+↘️ Response
 ============
 
-### < success >
+### 🔵 success
 
 ```
 {
@@ -24,7 +24,7 @@ Response
   "message": "서비스 탈퇴 성공"
 }
 ```
-### < Fail >
+### ❌ Fail 
 
 * jwt 없을 때
 
