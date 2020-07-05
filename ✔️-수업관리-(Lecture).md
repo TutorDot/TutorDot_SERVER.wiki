@@ -17,8 +17,16 @@
 ### ↗️ Request Body
 ```
 {
-  "id": "gngsn",
-  "password": "qwerty"
+  "lectureName": "엄서영과 권세희의 수학수업",
+  "schedules": [
+                 {day:월, orgStartTime:"01:00pm", orgEndTime:"03:00pm" },
+                 {day:금, orgStartTime:"01:00pm", orgEndTime:"03:00pm" },
+               ]
+  "orgLocation": "스타벅스 신촌점 2층",
+  "bank": "하나",
+  "accountNumber": "333302039123092",
+  "totalHours": 16,
+  "price": 50
 }
 ```
 
@@ -27,36 +35,9 @@
 #### 🔵 success
 ```
 {
-    "status": 200,
+    "status": 204,
     "success": true,
-    "message": "가구 포스트 불러오기 성공",
-    "data": {
-            "category": "가구>소파/거실가구>소파>일반소파",
-            "company": "까로네까사",
-            "title": "[50조한정] 로니 토스카 4인용",
-            "price": 1379000,
-            "discount": 63,
-            "imgs": [
-                {"imgUrl":"http://tineye.com/images/widgets/mona1.jpg"},
-                {"imgUrl":"http://tineye.com/images/widgets/mona2.jpg"},
-                {"imgUrl":"http://tineye.com/images/widgets/mona3.jpg"}
-            ],
-            "reviews": [{
-                    "imgUrl": "http://tineye.com/images/widgets/mona1.jpg",
-                    "profileImgUrl": "http://tineye.com/images/widgets/mona1.jpg",
-                    "name": "seoYng",
-                    "createdAt": "2018-05-01",
-                    "content": "이거 너무 이쁘고 좋아요. 짱!"
-                },
-                {
-                    "imgUrl": "http://tineye.com/images/widgets/mona1.jpg",
-                    "profileImgUrl": "http://tineye.com/images/widgets/mona1.jpg",
-                    "name": "dobleB",
-                    "price": "2020-05-01",
-                    "content": "SOPT 사무실에 너무 잘어울려요. 최고 !"
-                }
-            ]
-        }
+    "message": "수업 추가 성공"
 }
 ```
 
