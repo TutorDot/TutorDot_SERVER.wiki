@@ -6,7 +6,7 @@ Request Header
 ============
 ```
 {
-  "Content-Type":"multipart/form-data",
+  "Content-Type":"application/json",
   "jwt":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZHgiOjIsIm5hbWUiOiLqsr3shJzri4ghIiwiaWF0IjoxNTkwNTY3NDY1fQ.U_cGBtSA3x2G6GZIK_B1Ts5kaWr1jxhgE9t5fPJfbSM"
 }
 ```
