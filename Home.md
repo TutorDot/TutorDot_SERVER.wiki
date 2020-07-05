@@ -1,5 +1,9 @@
 # ✔️ BaseURL = 3.22.173.242:3000
 
+** lid : lectureId
+** did : diaryId
+** cid : classId
+
 ### 계정관련 (User)
 
 * [POST] `/user/signup` - 회원가입
