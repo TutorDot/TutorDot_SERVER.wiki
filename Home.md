@@ -23,9 +23,9 @@
 
 ### 수업일지 (Diary)
 
-* [GET] /diary - 전체 수업 일지 조회
-* [GET] /diary/:lid - 특정 수업 일지 조회
-* [GET] /diary/bar/:lid - 막대그래프 조회
-* [PUT] /diary/hw/:did - 수업 일지 수정
+* [GET] `/diary` - 전체 수업 일지 조회
+* [GET] `/diary/:lid` - 특정 수업 일지 조회
+* [GET] `/diary/bar/:lid` - 막대그래프 조회
+* [PUT] `/diary/hw/:did` - 수업 일지 수정
 
 ### 알림 (notice)
