@@ -23,7 +23,10 @@ Response
   "success": true,
   "message": "간편 프로필 조회 성공",
   "data": {
-      
+       "userName":"sehee",
+       "role": tutor,
+       "intro": "나는 물리와 수학을 가르치는 권세희선생님입니다!",
+       "profile":"이미지 경로"
     }
 }
 ```
