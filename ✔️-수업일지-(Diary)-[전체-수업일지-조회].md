@@ -37,8 +37,8 @@ Response
                "times":2,
                //"hour":10,
                "totalHours":16,
-               "classProgress":"수학의 정석 1권",
-               "homework":"수학의 정석 1~5 페이지",
+               "classProgress":"과학의 세계 1권",
+               "homework":"과학의 세계 1~5 페이지",
                "hwPerformance":세모 이미지 경로,
              }
           ]
