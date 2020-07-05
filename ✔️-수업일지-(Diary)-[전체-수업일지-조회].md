@@ -51,10 +51,8 @@ Response
 * totalHours: 입금 주기
 * classProgress: 진도 
 * homework: 숙제
-* hwPerformance: 숙제 이행률(동그라미/세모/엑스)
-  **동그라미: 1**
-  **세모: 2**
-  **엑스: 3**
+* hwPerformance: 숙제 이행률[**동그라미(1)/세모(2)/엑스(3)**]
+
 
 ### < Fail >
 
