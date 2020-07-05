@@ -7,7 +7,7 @@
 수업초대 버튼👇🏻 
 | 메소드 | 경로 | 뷰 |
 |----|----|----|
-| GET | /lecture/invitation | 마이 |
+| GET | /lecture/invitation/:lid | 마이 |
 
 ### ↗️ Request Header
 ```
@@ -24,12 +24,35 @@
 {
     "status": 200,
     "success": true,
-    "message": "수업 목록 조회 성공",
-    "data": []
+    "message": "초대 정보 불러오기 성공",
+    "data": {
+        "lectureName":"엄서영과 권세희의 수학수업"
+        "color":"yellow"
+        "code":"HSADAWEx"
+    }
 }
 ```
 
 #### ❌ fail
+
+- lid(LectureId)값이 없을 때
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "lid값이 없습니다.",
+}
+```
+
+- 해당 수업이 없을 때
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "해당 수업이 없습니다. lid를 확인해 주세요.",
+}
+```
+
 - jwt 없을 때
 ```
 {
