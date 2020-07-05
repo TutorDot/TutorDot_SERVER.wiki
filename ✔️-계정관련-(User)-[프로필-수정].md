@@ -61,16 +61,6 @@ Response
 }
 ```
 
-* 만료된 jwt: 로그인 다시 해서 jwt 재발급!
-
-```
-{
-    "status": 401,
-    "success": false,
-    "message": "토큰이 만료되었습니다."
-}
-```
-
 * 데이터 누락
 
 ```
