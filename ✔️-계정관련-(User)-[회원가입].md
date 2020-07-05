@@ -2,14 +2,14 @@
 |------|---|---|---|
 |POST|/user/signup|회원가입|회원가입|
 
-Request Header
+↗️ Request Header
 ============
 ```
 {
     "Content-Type":"application/json"
 }
 ```
-Request Body
+↗️ Request Body
 ============
 ```
 {
@@ -28,10 +28,10 @@ Request Body
 * intro: 사용자 한 줄 자기소개
 * profile: 사용자 프로필 사진
 
-Response
+↘️ Response
 ============
 
-### < success >
+### 🔵 success 
 
 ```
 {
@@ -40,7 +40,7 @@ Response
   "message": "회원가입 성공"
 }
 ```
-### < Fail >
+### ❌ Fail 
 
 * 아이디 중복
 
