@@ -2,7 +2,7 @@
 |------|---|---|---|
 |PUT|/user/profile|프로필 수정|마이|
 
-Request Header
+↗️ Request Header
 ============
 ```
 {
@@ -12,7 +12,7 @@ Request Header
 ```
 * jwt는 login시 생성된 토큰만을 기입해주셔야 유효성 체크가 됩니다. (유효기간 200H)
 
-Request Body
+↗️ Request Body
 ============
 ```
 {
@@ -27,10 +27,10 @@ Request Body
 * intro: 사용자 한 줄 자기소개
 * profile: 사용자 프로필 사진
 
-Response
+↘️ Response
 ============
 
-### < success >
+### 🔵 success 
 
 ```
 {
@@ -40,7 +40,7 @@ Response
 }
 ```
 
-### < Fail >
+### ❌ Fail 
 
 * jwt 없을 때
 
