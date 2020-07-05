@@ -44,7 +44,7 @@
 
 ```json
 {
-   "status" : 200,
+   "status" : 400,
    "success" : false,
    "message" : "수업 등록 실패"
 }
