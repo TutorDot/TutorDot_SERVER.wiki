@@ -27,7 +27,7 @@
 
 * [GET] `/calander` - 전체 수업 일정 조회
 * [GET] `/calander/:lid` - 특정 수업 일정 조회
-* [POST] `/calander/:lid` - 일정 추가
+* [POST] `/calander/class` - 일정 추가
 * [GET] `/calander/class/:cid` - 상세 일정 조회
 * [PUT] `/calander/class/:cid` - 일정 수정
 * [DELETE] `/calander/class/:cid` - 일정 삭제
