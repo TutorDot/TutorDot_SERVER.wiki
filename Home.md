@@ -4,6 +4,7 @@
 ** did : diaryId<br>
 ** cid : classId<br>
 
+** color(수업 색) : yellow , red , green , blue , purple  
 
 ### 계정관련 (User)
 
