@@ -20,6 +20,7 @@
 * [GET] `/lecture/:lid` - 수업 상세 조회
 * [PUT] `/lecture/:lid` - 수업 정보 수정
 * [GET] `/lecture/invitation/:lid` - 수업 초대
+* [POST] `/lecture/invitation` - 수업방 연결
 * [POST] `/lecture` - 수업 추가
 * [DELETE] `/lecture/:lid` - 수업방 나가기
 * [GET] `/lecture/toggle` - 토글 수업목록 조회
