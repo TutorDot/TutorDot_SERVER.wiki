@@ -24,7 +24,6 @@
 * [POST] `/lecture` - 수업 추가
 * [DELETE] `/lecture/:lid` - 수업방 나가기
 * [GET] `/lecture/toggle` - 토글 수업목록 조회
-* [POST] `/lecture/invitation` - 수업 방 연결 버튼 클릭 시
 
 ### 캘린더 (Calander)
 
