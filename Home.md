@@ -23,7 +23,7 @@
 * [POST] `/lecture/invitation` - 수업방 연결
 * [POST] `/lecture` - 수업 추가
 * [DELETE] `/lecture/:lid` - 수업방 나가기
-* [GET] `/lecture/toggle` - 토글 수업목록 조회
+* [GET] `/lecture/name` - 토글 수업목록 조회
 
 ### 캘린더 (Calander)
 
