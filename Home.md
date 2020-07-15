@@ -46,5 +46,4 @@
 
 * [GET] `/notice` - 알림 탭
 * [GET] `/notice/:lid` - 알람 > 수업선택
-* [GET] `/notice/date` - 매일 밤 00:00 (날짜 변경 시)
 * [GET] `/notice/update` - 수업이 업데이트 되었을 때
