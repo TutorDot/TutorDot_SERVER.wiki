@@ -46,4 +46,4 @@
 
 * [GET] `/notice` - 알림 탭
 * [GET] `/notice/:lid` - 알람 > 수업선택
-* [GET] `/notice/update` - 수업이 업데이트 되었을 때
+* [GET] `/notice/checkTommorrow` - 자정 알림 조회
