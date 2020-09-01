@@ -1,4 +1,4 @@
-# ✔️ BaseURL = 3.22.173.242:3000
+# ✔️ BaseURL = 15.165.186.228:3000
 
 ** lid : lectureId<br>
 ** did : diaryId<br>
