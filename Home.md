@@ -46,3 +46,4 @@
 
 * [GET] `/notice` - 알림 탭
 * [GET] `/notice/:lid` - 알람 > 수업선택
+* [GET] `/notice/addlecture` - 알람 > 수업일지가 추가되었습니다.
