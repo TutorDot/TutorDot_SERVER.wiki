@@ -3,6 +3,7 @@
 ** lid : lectureId<br>
 ** did : diaryId<br>
 ** cid : classId<br>
+** qid : questionId<br>
 
 ** color(수업 색) : yellow , red , green , blue , purple  
 
@@ -41,6 +42,13 @@
 * [GET] `/diary/:lid` - 특정 수업 일지 조회
 * [GET] `/diary/bar/:lid` - 막대그래프 조회
 * [PUT] `/diary/hw/:did` - 수업 일지 수정
+
+### 질문란 (question)
+
+* [GET] `/question` - 전체 수업 질문 조회
+* [GET] `/question/:lid` - 상세 수업 질문 조회
+* [POST] `/question` - 질문 작성
+* [GET] `/question/:qid` - 상세 질문 조회 
 
 ### 알림 (notice)
 
