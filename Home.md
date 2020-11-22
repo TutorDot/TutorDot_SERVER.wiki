@@ -48,7 +48,7 @@
 * [GET] `/question` - 전체 수업 질문 조회
 * [GET] `/question/:lid` - 상세 수업 질문 조회
 * [POST] `/question` - 질문 작성
-* [GET] `/question/:qid` - 상세 질문 조회 
+* [GET] `/question/question/:qid` - 상세 질문 조회 
 
 ### 알림 (notice)
 
