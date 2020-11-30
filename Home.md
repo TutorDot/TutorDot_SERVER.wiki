@@ -12,6 +12,7 @@
 * [POST] `/user/signup` - 회원가입
 * [POST] `/user/signin` - 로그인
 * [POST] `/user/signin/duplication` - 로그인 아이디 중복 확인
+* [POST] `/user/changepassword` - 비밀번호 변경
 * [GET] `/user/profile` - 간편 프로필
 * [PUT] `/user/profile` - 프로필 수정
 * [DELETE] `/user/profile` - 서비스 탈퇴
