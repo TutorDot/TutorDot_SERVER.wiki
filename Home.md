@@ -15,6 +15,7 @@
 * [POST] `/user/changepassword` - 비밀번호 변경
 * [GET] `/user/profile` - 간편 프로필
 * [PUT] `/user/profile` - 프로필 수정
+* [PUT] `/user/intro` - 자기소개서 수정
 * [DELETE] `/user/profile` - 서비스 탈퇴
 
 ### 수업관리 (Lecture)
